@@ -14,3 +14,6 @@ The key goals are:
 * The dataset consists of multiple folders, each representing a specific class, such as `Cardboard`, `Food_Waste`, and `Metal`.
 * Within each folder, there are images of objects that belong to that category.
 * However, these items are not further subcategorised. <br> For instance, the `Food_Waste` folder may contain images of items like coffee grounds, teabags, and fruit peels, without explicitly stating that they are actually coffee grounds or teabags.
+
+## **Link of the dataset**
+Link:- https://drive.google.com/file/d/1NSFTzYZXRN2Hj5XEz8suJfk6TqKJU55l/view?usp=drive_link
